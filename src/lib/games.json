@@ -139,5 +139,16 @@
     ],
     "developer": "Stan Flint",
     "teaser": "voxorp_teaser.webp"
+  },
+  {
+    "name": "Slime Forever",
+    "domain": "slime.lol",
+    "description": "Slime volleyball, soccer and hoops: play ranked online, with friends or against bots. Customize your slime and unlock rare abilities and gear.",
+    "categories": [
+      "2D",
+      "Action"
+    ],
+    "developer": "Idle Hands",
+    "teaser": "slimeforever_teaser.webp"
   }
 ]
